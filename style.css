@@ -1,0 +1,21 @@
+body{
+    text-align:center;
+    font-family:Arial;
+    margin-top:100px;
+    background:#f2f2f2;
+}
+
+input{
+    padding:10px;
+    width:200px;
+}
+
+button{
+    padding:10px;
+    margin-left:10px;
+}
+
+#result{
+    margin-top:20px;
+    font-size:20px;
+}
